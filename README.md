@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=blur&height=280&color=000000&text=Nanda%20Kumar%20M&textBg=false&fontAlign=50&animation=fadeIn&stroke=C7FF36&desc=Aspiring Cloud & DevOps Engineer%20%7C%20Full-Stack%20Web%20Development&descSize=28&descAlign=50&descAlignY=77&fontSize=82&fontColor=FFFFFF&reversal=true" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=blur&height=280&color=000000&text=Nanda%20Kumar%20M&textBg=false&fontAlign=50&animation=fadeIn&stroke=C7FF36&desc=Tech%20Enthusiast%20%7C%20Cloud%20%26%20DevOps%20%7C%20Full-Stack%20Developer&descSize=24&descAlign=50&descAlignY=77&fontSize=82&fontColor=FFFFFF&reversal=true" width="100%" />
 
 <br>
 
@@ -10,24 +10,30 @@
 
 # 👋 Hi, I'm Nanda Kumar M
 
-I'm a **Full-Stack Web Developer** currently **learning Cloud Computing** and exploring how applications are deployed, managed, and scaled in cloud environments.
+I'm a **Tech Enthusiast** working across **Cloud, DevOps, and Full-Stack Web Development**. I work with AWS infrastructure, Linux, and DevOps practices, and I bring a software development background to deploying and running applications in the cloud.
 
-### ☁️ Cloud Computing
+### ☁️ Cloud & DevOps
 
-Currently learning and exploring:
+**Cloud Platform (AWS)**<br>
+EC2 · VPC · IAM · S3 · RDS · ALB · Auto Scaling · Route 53 · CloudFront · Lambda · SNS · SQS
 
-* Cloud fundamentals
-* Linux & server administration
-* Cloud infrastructure
-* Networking fundamentals
-* Cloud deployment
-* Containers & Docker
-* Cloud services
-* Application hosting and scalability
+**Monitoring & Logging**<br>
+Amazon CloudWatch · AWS CloudTrail
+
+**Infrastructure, Containers & CI/CD**<br>
+Terraform · Docker · Docker Compose · GitHub Actions · Linux · Ubuntu · Nginx
+
+<img src="https://skillicons.dev/icons?i=aws,terraform,docker,githubactions,linux,ubuntu,nginx,py,bash" />
+
+### 🚀 Cloud Projects
+
+* **Self-Healing AWS Infrastructure:** Provisioned an ALB and Auto Scaling setup across two Availability Zones with Terraform, and verified automatic instance replacement by terminating EC2 instances.
+* **CI/CD Pipeline Automation:** Created GitHub Actions workflows to automate application validation, build, and deployment.
+* **Three-Tier AWS Architecture:** Designed separate presentation, application, and database layers using VPC subnets, security groups, ALB, EC2, and RDS.
 
 ### 🌐 Full-Stack Web Development
 
-Technologies I currently work with:
+Technologies I work with:
 
 **Frontend**
 
@@ -48,16 +54,6 @@ Technologies I currently work with:
 ### 🛠️ Tools & Platforms
 
 <img src="https://skillicons.dev/icons?i=vscode,postman,vercel,netlify,canva" />
-
-### 📚 Currently Learning
-
-* Cloud Computing
-* Linux
-* Docker & Containers
-* Cloud Infrastructure
-* Networking
-* Cloud Deployment
-* Backend Architecture
 
 <br>
 
@@ -95,7 +91,7 @@ Technologies I currently work with:
 
 # 🌐 Connect With Me
 
-<a href="https://www.linkedin.com/in/nanda-kumar-m-852411339/" target="_blank">
+<a href="https://www.linkedin.com/in/nandakumarm-/" target="_blank">
   <img src="https://img.shields.io/badge/LINKEDIN-C7FF36?style=for-the-badge&logo=linkedin&logoColor=000000" alt="LinkedIn" />
 </a>
 

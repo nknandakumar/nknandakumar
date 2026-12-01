@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=blur&height=280&color=000000&text=Nanda%20Kumar%20M&textBg=false&fontAlign=50&animation=fadeIn&stroke=C7FF36&desc=Tech%20Enthusiast%20%7C%20Cloud%20%26%20DevOps%20%7C%20Full-Stack%20Developer&descSize=24&descAlign=50&descAlignY=77&fontSize=82&fontColor=FFFFFF&reversal=true" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=000000&text=Nanda%20Kumar%20M&textBg=false&fontAlign=50&animation=fadeIn&stroke=C7FF36&strokeWidth=2&desc=Tech%20Enthusiast%20%7C%20Cloud%20%26%20DevOps%20%7C%20Full-Stack%20Developer&descSize=22&descAlign=50&descAlignY=75&fontSize=60&fontColor=FFFFFF&reversal=true" width="100%" />
 
 <br>
 
